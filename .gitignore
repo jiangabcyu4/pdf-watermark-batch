@@ -4,3 +4,6 @@ build/
 dist/
 *.spec.bak
 .venv/
+_tools_release.py
+dist/
+RELEASE_BODY.md
