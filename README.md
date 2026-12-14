@@ -4,6 +4,16 @@
 
 适用于尽调材料、投标文件、融资 BP 等对外发送前的定级与留痕。
 
+## 下载
+
+| 平台 | 地址 |
+|---|---|
+| GitHub Releases | https://github.com/jiangabcyu4/pdf-watermark-batch/releases |
+| Gitee Releases | https://gitee.com/jaeyeon/pdf-watermark-batch/releases |
+
+- `PDFWatermark-v1.0.0-onefile-win64.exe`（31 MB）：单文件，双击即用
+- `PDFWatermark-v1.0.0-portable-win64.zip`（30 MB）：解压即用，启动更快
+
 ## 特性
 
 - **不改原件**：在副本上叠加文本水印，页数、页面尺寸、正文、批注、印章均不变
